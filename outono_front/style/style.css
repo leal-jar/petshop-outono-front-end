@@ -135,13 +135,13 @@ nav ul li a:hover {
     padding: 0.5vw 2vw 0.5vw 2vw;
     border-radius: 2vw 0.5vw 2vw 0.5vw;
     font-size: clamp(12px, 3vw, 18px);
-    background-color: #8c5523;
+    background-color: #562e13;
     color: rgb(255, 255, 255);
     font-weight: 500;
 }
 .main-section-why p, .main-section-what p {
     padding: 0.7vw 0.7vw 0.7vw 0.7vw;
-    border-radius: 1vw;
+    border-radius: 0.5vw;
     font-size: clamp(10px, 2.5vw, 18px);
     background-color: rgb(239, 239, 239);
     color: rgb(103, 45, 23);
@@ -150,14 +150,12 @@ nav ul li a:hover {
 .main-section-what, .main-section-why, .main-section-services {
     display: flex;
     flex-direction: column;
-    gap: 1vh;
+    gap: 0.5vh;
     text-align: justify;
 }
-
 .main-section-services {
     gap: 5vh;
 }
-
 .services, .animals {
     display: flex;
     flex-wrap: wrap;
@@ -169,10 +167,16 @@ nav ul li a:hover {
     box-shadow: 0px 5px 15px 5px rgba(0,0,0,0.3);
 }
 .services p, .animals p {
-    background-color: rgb(45, 77, 30);
+    background-color: rgb(64, 109, 43);
     padding: 0.3vw 1.2vw;
     border-radius: 2vw;
     color: white;
+    font-size: clamp(10px, 2vw, 16px);
+}
+.services h2, .animals h2 {
+    display: flex;
+    align-items: center;
+    gap: 1vw;
 }
 /* Celulares pequenos */
 @media (max-width: 480px) {
