@@ -1,0 +1,212 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+    font-family: 'Poppins', sans-serif;
+}
+body {
+    background-color: rgb(204, 187, 175);
+}
+nav {
+    position: fixed;
+    z-index: 1000;
+    top: 0%;
+    left: 0%;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 4rem;
+    background-color: rgb(95, 37, 16);
+    box-shadow: 0px -5px 15px 15px rgba(0,0,0,0.3);
+}
+nav ul {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    width: 100%;
+    height: 100%;
+}
+nav ul li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    list-style: none;
+}
+nav ul li a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    border-radius: 4vw 1vw 4vw 1vw;
+    font-size: clamp(12px, 2vw, 16px);
+    color: rgb(187, 187, 187);
+    text-decoration: none;
+    transition: 0.2s ease-in-out;
+}
+nav ul li a:hover {
+    background-color: rgb(135, 57, 18);
+    color: rgb(255, 255, 255);
+}
+.banner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 12rem;
+    margin-top: 4rem;
+    background-image: url(/images/banner.png);
+    background-size: contain;
+    color: rgb(255, 255, 255);
+    box-shadow: inset 0px -5px 15px 15px rgba(42, 17, 8, 0.6);
+}
+.banner img {
+    width: 12rem;
+    height: 100%;
+}
+.banner-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.banner h1 {
+    font-size: clamp(22px, 3vw, 32px);
+    font-weight: 600;
+}
+.banner h2 {
+    font-size: clamp(12px, 2vw, 22px);
+    font-weight: 400;
+}
+.button-modal {
+    position: relative;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 20vh;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0px 5px 15px 5px rgba(0,0,0,0.3);
+}
+.button-modal a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1vw;
+    padding: 2vw 2.5vw 2vw 2.5vw;
+    border-radius: 1vw;
+    font-size: clamp(12px, 2vw, 20px);
+    text-align: center;
+    background-color: rgb(60, 86, 47);
+    color: rgb(187, 187, 187);
+    box-shadow: 0px 5px 15px 5px rgba(0,0,0,0.2);
+    text-decoration: none;
+    transition: 0.2s ease-in-out;
+}
+.button-modal a i {
+    font-size: clamp(16px, 2.5vw, 22px);
+}
+.button-modal a:hover {
+    transform: scale(1.1);
+    background-color: rgb(87, 107, 61);
+    color: rgb(255, 255, 255);
+}
+.main-section {
+    display: flex;
+    flex-direction: column;
+    gap: 5vh;
+    height: 100vh;
+    padding: 6vw 4vw 4vw 4vw;
+    background-color: #dddddd;
+    font-family: 'Manrope', sans-serif;
+}
+.main-section h1 {
+    font-size: clamp(15px, 3vw, 30px);
+    text-align: center;
+    color: rgb(47, 29, 23);
+}
+.main-section-what h2, .main-section-why h2, .main-section-services
+.services h2, .main-section-services .animals h2 {
+    padding: 0.5vw 2vw 0.5vw 2vw;
+    border-radius: 2vw 0.5vw 2vw 0.5vw;
+    font-size: clamp(12px, 3vw, 18px);
+    background-color: #8c5523;
+    color: rgb(255, 255, 255);
+    font-weight: 500;
+}
+.main-section-why p, .main-section-what p {
+    padding: 0.7vw 0.7vw 0.7vw 0.7vw;
+    border-radius: 1vw;
+    font-size: clamp(10px, 2.5vw, 18px);
+    background-color: rgb(239, 239, 239);
+    color: rgb(103, 45, 23);
+    box-shadow: 0px 5px 15px 5px rgba(0,0,0,0.3);
+}
+.main-section-what, .main-section-why, .main-section-services {
+    display: flex;
+    flex-direction: column;
+    gap: 1vh;
+    text-align: justify;
+}
+
+.main-section-services {
+    gap: 5vh;
+}
+
+.services, .animals {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5vw;
+    background-color: rgb(239, 239, 239);
+    padding: 0.7vw 0.7vw 0.7vw 0.7vw;
+    border-radius: 1vw;
+    box-shadow: 0px 5px 15px 5px rgba(0,0,0,0.3);
+}
+.services p, .animals p {
+    background-color: rgb(45, 77, 30);
+    padding: 0.3vw 1.2vw;
+    border-radius: 2vw;
+    color: white;
+}
+/* Celulares pequenos */
+@media (max-width: 480px) {
+    .banner img {
+        width: 8rem;
+        height: 65%;
+    }
+    .button-modal a {
+        width: 80%;
+        padding: 3vw 2vw 3vw 2vw;
+    }
+    .button-modal {
+        flex-direction: column;
+        height: 30vh;
+    }
+}
+/* Celulares grandes */
+@media (min-width: 481px) and (max-width: 768px) {
+    .button-modal {
+        flex-direction: column;
+        height: 30vh;
+    }
+    .button-modal a {
+        width: 70%;
+    }
+}
+/* Tablets */
+@media (min-width: 769px) and (max-width: 1023px) {
+    .button-modal {
+        flex-direction: column;
+        height: 30vh;
+    }
+    .button-modal a {
+        width: 60%;
+        padding: 1vw 0.5vw 1vw 0.5vw;
+    }
+}
