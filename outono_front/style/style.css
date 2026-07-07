@@ -408,7 +408,7 @@ nav ul li a:hover {
     border-radius: 0.5vw;
     background-color: var(--color-primary-light);
     color: var(--color-white);
-    font-size: clamp(12px, 2vw, 18px);
+    font-size: clamp(9px, 2vw, 18px);
     position: relative;
     transform: translateY(-1.5vw) translateX(-9vw);
 }
