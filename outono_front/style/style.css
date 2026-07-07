@@ -27,6 +27,7 @@
     --color-white: #ffffff;
     --color-animal-border: #935333;
     --color-dark-red: #5f1410;
+    --color-star: #ffc107;
 
     --shadow-medium: 0px 5px 15px 5px rgba(0, 0, 0, 0.3);
     --shadow: 0px -5px 15px 15px rgba(0, 0, 0, 0.3);
@@ -120,7 +121,14 @@ nav ul li a:hover {
     margin-top: 4rem;
 }
 
-.second-banner,
+.second-banner {
+    flex-direction: column;
+    gap: 1.5vw;
+    height: auto;
+    min-height: 15rem;
+    padding: 2vw 4vw;
+}
+
 .third-banner {
     height: 10rem;
 }
@@ -145,6 +153,51 @@ nav ul li a:hover {
 .banner h2 {
     font-size: clamp(12px, 2vw, 22px);
     font-weight: 400;
+}
+
+/* Avaliações (dentro do segundo banner) */
+.reviews-title {
+    color: var(--color-white);
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(14px, 2.5vw, 22px);
+    font-weight: 600;
+    text-align: center;
+}
+
+.reviews {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    justify-content: center;
+    gap: 1.5vw;
+    width: 100%;
+}
+
+.review {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5vw;
+    padding: 1vw 2vw;
+    border-radius: 0.8vw;
+    background-color: var(--color-white);
+    box-shadow: var(--shadow-medium);
+}
+
+.review-name {
+    color: var(--color-text-dark);
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(10px, 2vw, 14px);
+    font-weight: 500;
+    text-align: center;
+}
+
+.review-stars {
+    display: flex;
+    gap: 0.3vw;
+    color: var(--color-star);
+    font-size: clamp(12px, 2vw, 16px);
 }
 
 /* ========================================================================
@@ -638,9 +691,24 @@ footer {
         height: 65%;
     }
 
-    .second-banner,
+    .second-banner {
+        min-height: 5rem;
+        gap: 1rem;
+        padding: 4vw;
+    }
+
+    .reviews {
+        width: 60%;
+        height: 60%;
+    }
+
     .third-banner {
         height: 5rem;
+    }
+
+    .reviews {
+        flex-direction: column;
+        gap: 2vw;
     }
 
     .button-modal {
@@ -710,7 +778,12 @@ footer {
 
 /* Celulares grandes */
 @media (min-width: 481px) and (max-width: 768px) {
-    .second-banner,
+    .second-banner {
+        min-height: 7rem;
+        gap: 1rem;
+        padding: 3vw 4vw;
+    }
+
     .third-banner {
         height: 7rem;
     }
@@ -755,6 +828,10 @@ footer {
     .return-button {
         padding: 3vw 3.5vw;
         left: 5%;
+    }
+
+    .reviews {
+        width: 80%;
     }
 }
 
